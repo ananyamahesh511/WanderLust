@@ -170,13 +170,6 @@ Through this project I gained hands-on experience with:
 
 ---
 
-## Author
-
-**Ananya M**
-
-LinkedIn: https://linkedin.com/in/your-profile
-
-GitHub: https://github.com/ananyamahesh511
 
 ---
 
